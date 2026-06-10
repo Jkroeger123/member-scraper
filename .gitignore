@@ -1,0 +1,16 @@
+# Secrets — contains live Browserbase API key. NEVER commit.
+.env
+
+# Dependencies
+node_modules/
+
+# Run logs
+*.log
+
+# macOS
+.DS_Store
+
+# Scraped output — contains PII (emails/phones). Kept local, NOT pushed
+# (repo is public). Delete these lines if you ever want to commit the data.
+collected-urls/
+scraped-data/
